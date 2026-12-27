@@ -4,6 +4,10 @@
   <p><strong>Senior PHP &amp; Python Developer · Software Architect · AI Educator</strong></p>
   <p>15+ years of programming experience • Web engineering, Android applications and data-driven SEO</p>
   <p><a href="https://webkhani.com/"><strong>🌐 webkhani.com</strong></a> &nbsp; | &nbsp; <a href="https://webkhani.com/site-ready-wordpress/">WordPress Products</a> &nbsp; | &nbsp; <a href="https://webkhani.com/ai-video-course/">AI Education</a></p>
+  <p>
+    <img alt="Profile views (approximate)" src="https://komarev.com/ghpvc/?username=webkhani&amp;label=PROFILE+VIEWS&amp;color=087f83&amp;style=for-the-badge" />
+    <a href="https://github.com/webkhani?tab=followers"><img alt="GitHub followers" src="https://img.shields.io/github/followers/webkhani?style=for-the-badge&amp;label=FOLLOWERS&amp;logo=github&amp;logoColor=white&amp;color=087f83&amp;labelColor=122944" /></a>
+  </p>
 </div>
 
 ---
@@ -15,7 +19,19 @@ I'm **Milad Khani (میلاد خانی)**, the developer behind **WebKhani (وب
 ## 02 / Core Technologies
 
 <div align="center">
-  <img src="technology.svg" alt="PHP, Python, JavaScript, Java, WordPress and REST API technology stack" width="100%" />
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" />
+  <img alt="WordPress" src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&amp;logo=wordpress&amp;logoColor=white" />
+  <img alt="WooCommerce" src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&amp;logo=woocommerce&amp;logoColor=white" />
+  <br />
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-B59912?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" />
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white" />
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css&amp;logoColor=white" />
+  <img alt="Android" src="https://img.shields.io/badge/Android-268C66?style=for-the-badge&amp;logo=android&amp;logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-B75A29?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" />
+  <br />
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-087F83?style=for-the-badge" />
+  <img alt="Search Console" src="https://img.shields.io/badge/Search%20Console-4285F4?style=for-the-badge&amp;logo=googlesearchconsole&amp;logoColor=white" />
 </div>
 
 | Engineering discipline | Capabilities |
